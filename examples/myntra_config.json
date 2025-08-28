@@ -1,0 +1,16 @@
+{
+  "url": "https://www.myntra.com/men-shop",
+  "prompt": "Extract all the product names and their orignal price, current price and discount in percentage and remove the brackets from percentage and add rupees where it is in rs.in orignal price, curret price and discount(where there is no % sign add Rs.",
+  "output_format": {
+    "total": "number",
+    "products": [
+      {
+        "Product": "string",
+        "Orignal Price": "string",
+        "Current price": "string",
+        "Discount": "string"
+      }
+    ]
+  },
+  "what_to_scrape": "Product names, original prices, current prices, and discount percentages from Myntra men's shop"
+}
